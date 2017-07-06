@@ -1,1 +1,3 @@
-Welcome to the chemistry wiki!
+化学题材小说《元素周期战》！ <br> 
+欢迎您！ <br>
+你可以从右边的目录找您想要的东西！
